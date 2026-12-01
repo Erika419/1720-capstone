@@ -1,7 +1,7 @@
 export const allRecipes =   
 [{
     "title": "Honey Salmon",
-    "images": "images/honey-salmon.jpg",
+    "images": "images/honeySalmon.webp",
     "ingredients": [
       "1 cup honey",
       "1/2 cup mustard",
@@ -15,7 +15,7 @@ export const allRecipes =
   },
   {
     "title": "Fluffy Blueberry Pancakes",
-    "images": "images/fluffy-blueberry-pancakes.jpg",
+    "images": "images/blueberryPancakes.webp",
     "ingredients": [
       "1.5 cups all-purpose flour",
       "2 tablespoons granulated sugar",
@@ -40,7 +40,7 @@ export const allRecipes =
   },
   {
     "title": "Southwest Black Bean and Corn Tacos",
-    "images": "images/black-bean-corn-tacos.jpg",
+    "images": "images/tacos.webp",
     "ingredients": [
       "1 tablespoon olive oil",
       "1 can (15 ounces) black beans, drained and rinsed",
@@ -66,7 +66,7 @@ export const allRecipes =
   },
   {
     "title": "Lemon Herb Roasted Potatoes",
-    "images": "images/lemon-herb-roasted-potatoes.jpg",
+    "images": "images/potatoes.webp",
     "ingredients": [
       "2 pounds baby potatoes, halved",
       "2 tablespoons olive oil",
@@ -90,7 +90,7 @@ export const allRecipes =
   },
   {
     "title": "Chocolate Chip Banana Muffins",
-    "images": "images/chocolate-chip-banana-muffins.jpg",
+    "images": "images/muffin.webp",
     "ingredients": [
       "3 ripe bananas, mashed",
       "1/3 cup melted butter",

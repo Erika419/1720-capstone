@@ -130,7 +130,19 @@ nav li a.active {
         color: var(--color-mygrey-60);
         }
 
-  
+  /**formatsbuttonto be right size**/
+        #closeButton{
+            background-color: var(--color-secondary);
+            height: 44px;
+            width:44px;
+            border-radius: 50%;
+            color:white;
+            font-size: 1.5rem;
+        }
+
+    #popupBox{
+        background-color: var(--color-mygrey-20);
+    }
 
 /**social media tag**/
     .social{
