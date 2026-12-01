@@ -150,19 +150,13 @@ nav li a.active {
 
     #popupInfo{
         display:flex;
-        flex-direction: column;
+        flex-direction: row; 
         justify-content: center;
         align-items: center;
+        gap: 10px;
+        background-color: red;
     }
 
-    .show-stuff{
-        display:flex;
-        flex-direction: column;
-        justify-content: center;
-        align-items: center;
-        padding: 10px;
-        background-color: red;
-    };
 
 /**social media tag**/
     .social{
