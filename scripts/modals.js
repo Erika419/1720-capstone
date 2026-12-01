@@ -33,7 +33,7 @@ function showStuff(r){
     <h2>${r.title}</h2>
     <img src="${r.images}" alt="${r.title}">
     <ul><span> Ingredients: </span>
-    <li>${r.ingredients.join("\n")}</li></ul>
+    <ul>${r.ingredients.map(i => `<li>${i}</li>`).join("")}</ul>
     <p><span>Directions:</span></p>
     <ul>${r.directions.map(d => `<li>${d}</li>`).join("")}</ul>`
 

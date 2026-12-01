@@ -151,11 +151,12 @@ nav li a.active {
     #popupInfo{
         display:flex;
         flex-direction: column;
-        background-color: var(--color-mygrey-20);
+        background-color: red;
     }
 
     #showRecipes{
         padding:10px;
+        background-color: red;
     }
 
 /**social media tag**/
