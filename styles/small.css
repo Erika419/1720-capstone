@@ -155,8 +155,12 @@ nav li a.active {
         align-items: center;
     }
 
-    #showRecipes{
-        padding:10px;
+    .show-stuff{
+        display:flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+        padding: 10px;
     };
 
 /**social media tag**/
