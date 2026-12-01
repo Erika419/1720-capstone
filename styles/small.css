@@ -154,7 +154,7 @@ nav li a.active {
         justify-content: center;
         align-items: center;
         gap: 10px;
-        background-color: red;
+        
     }
 
 
@@ -185,109 +185,6 @@ nav li a.active {
     .social a:hover{
         background-color: rgb(255.255.255, 0.8);
     }
-
-
-    /**Form Layout tag**/
-    form{
-    margin: 1rem 10px;
-
-    label{
-        display: block;
-        font-size: 0.7rem;
-        font-weight: 600;
-        padding-top:0.2rem;
-        color: var(--color-mygrey-40);
-        text-transform: uppercase;
-    }
-
-    input[type="number"]{
-        display:block;
-        margin: 0.1rem 0 1rem 0;
-        padding: 0.6rem 10px;
-        border: 1px solid var(--color-mygrey-10);
-        border-radius: 4px;
-        border-left-width: 5px;
-        border-left-color: var(--color-mygrey-10);
-        font-size: 0.8rem;
-        background-color: var(--color-mygrey-05);
-        width: 90%;
-        &::placeholder{
-            color: var(--color-mygrey-30);
-        }
-    }
-
-    input:required{
-        border-left-color: var(--color-primary);
-    }
-
-    input:focus{
-        outline: none;
-        border-left-color: var(--color-secondary);
-    }
-
-    input:required:valid{
-        border-left-color: var(--color-secondary);
-    }
-
-    #button{
-        display: flex;
-        justify-content: center;
-        align-items: center;
-        text-align: center;
-        background-color: var(--color-secondary);
-        color: var(--color-mygrey-0);
-        font-size: 1rem;
-        border:none;
-        border-radius: 1rem;
-        padding: 0.75rem 1.5rem;
-        margin: 2rem 0;
-        -webkit-appearance: none;
-        appearance:none;
-        &:hover{
-            box-shadow: 0 0 10px var(--color-mygrey-30);
-        }
-    }
-}
-
-/**1720-Weather styling**/
-#info{
-    background-color: rgba(208, 208, 208, 0.542);
-    display:flex;
-    flex-direction: column;
-    justify-content: center;
-    align-items: center;
-    text-align: center;
-    height: auto;
-    margin: 0 auto;  
-}
-
-#button-container{
-    display: flex;
-    justify-content: center;
-    align-items: center;
-    gap: 10px;
-    flex-wrap: wrap;
-}
-
-button{
-    padding:10px;
-    background-color: var(--color-primary);
-    color:white;
-     &:hover{
-        box-shadow: 0 0 10px rgba(0,0,0,0.3);
-}
-}
-
-h2{
-    color:black;
-    background-color: rgba(208, 208, 208, 0.542);
-    width:auto;
-
-        display: flex;
-    justify-content: center;
-    align-items: center;
-        flex-wrap: wrap;
-}
 
 /**footer tag**/
     footer{

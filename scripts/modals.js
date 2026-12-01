@@ -12,10 +12,13 @@ allRecipes.forEach(recipe => {
 
     const recipeCard = document.createElement("section");
 
-    recipeCard.innerHTML = `
-        <h3>${recipe.title}</h3>
-        <a href="#" class="recipeLink">View ${recipe.title}</a>
-    `;
+    if (recipe.title === "View Honey Salmon") {
+            
+        recipeCard.innerHTML = `
+            <h3>${recipe.title}</h3>
+            <a href="#" class="recipeLink">View ${recipe.title}</a>
+        `;
+    }
 
     recipeCard.querySelector(".recipeLink").addEventListener("click", (event) => {
         event.preventDefault();
