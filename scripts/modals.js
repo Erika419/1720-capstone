@@ -6,18 +6,25 @@ const popupInfo = document.querySelector("#popupInfo");
 const closeButton =document.querySelector("#closeButton");
 
 
-//Creates a card for each recipe  
+
+ // Creates a card for each recipe
 allRecipes.forEach(recipe => {
-    //console.log(recipe);
+
     const recipeCard = document.createElement("section");
-    recipeCard.innerHTML =`
+
+    recipeCard.innerHTML = `
         <h3>${recipe.title}</h3>
-        <p><span> Recipe ID: </span> ${recipe.id}</p>
-        <button> Link</button>
+        <a href="#" class="recipeLink">View ${recipe.title}</a>
     `;
-    recipeCard.querySelector("button").addEventListener("click", () => showStuff(recipe))
+
+    recipeCard.querySelector(".recipeLink").addEventListener("click", (event) => {
+        event.preventDefault();
+        showStuff(recipe);
+    });
+
     showRecipes.appendChild(recipeCard);
 });
+
 
 //shows info for each card/dialog once more info is clicked and has a close button
 function showStuff(r){
