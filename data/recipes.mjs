@@ -1,5 +1,6 @@
 export const allRecipes =   
 [{
+    "id": 1,
     "title": "Honey Salmon",
     "images": "images/honeySalmon.webp",
     "ingredients": [
@@ -14,6 +15,7 @@ export const allRecipes =
     ]
   },
   {
+    "id": 2,
     "title": "Fluffy Blueberry Pancakes",
     "images": "images/blueberryPancakes.webp",
     "ingredients": [
@@ -39,6 +41,7 @@ export const allRecipes =
     ]
   },
   {
+    "id": 3,
     "title": "Southwest Black Bean and Corn Tacos",
     "images": "images/tacos.webp",
     "ingredients": [
@@ -65,6 +68,7 @@ export const allRecipes =
     ]
   },
   {
+    "id": 4,
     "title": "Lemon Herb Roasted Potatoes",
     "images": "images/potatoes.webp",
     "ingredients": [
@@ -89,6 +93,7 @@ export const allRecipes =
     ]
   },
   {
+    "id": 5,
     "title": "Chocolate Chip Banana Muffins",
     "images": "images/muffin.webp",
     "ingredients": [

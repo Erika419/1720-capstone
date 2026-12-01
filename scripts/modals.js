@@ -11,8 +11,8 @@ allRecipes.forEach(recipe => {
     //console.log(recipe);
     const recipeCard = document.createElement("section");
     recipeCard.innerHTML =`
-        <h2>${recipe.title}</h2>
-        <img src="${recipe.images}" alt="${recipe.title}" width="200" height="300">
+        <h3>${recipe.title}</h3>
+        <p><span> Recipe ID: </span> ${recipe.id}</p>
         <button> Link</button>
     `;
     recipeCard.querySelector("button").addEventListener("click", () => showStuff(recipe))
@@ -23,6 +23,8 @@ allRecipes.forEach(recipe => {
 function showStuff(r){
     console.log(r);
     popupInfo.innerHTML = `
+    <h2>${r.title}</h2>
+    <img src="${r.images}" alt="${r.title}">
     <p><span> Ingredients: </span> ${r.ingredients.join(", ")}</p>
     <p><span> Directions: </span> ${r.directions.join(", ")}</p>`
 
