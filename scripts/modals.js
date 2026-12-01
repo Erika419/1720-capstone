@@ -18,14 +18,14 @@ allRecipes.forEach(recipe => {
             <h3>${recipe.title}</h3>
             <a href="#" class="recipeLink">View ${recipe.title}</a>
         `;
+
+        recipeCard.querySelector(".recipeLink").addEventListener("click", (event) => {
+            event.preventDefault();
+            showStuff(recipe);
+        });
+
+        showRecipes.appendChild(recipeCard);
     }
-
-    recipeCard.querySelector(".recipeLink").addEventListener("click", (event) => {
-        event.preventDefault();
-        showStuff(recipe);
-    });
-
-    showRecipes.appendChild(recipeCard);
 });
 
 
