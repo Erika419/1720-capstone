@@ -1,12 +1,12 @@
 import { allRecipes } from "../data/recipes.mjs";
 
-const showMovies = document.querySelector("#showMovies");
+const showRecipes = document.querySelector("#showRecipes");
 const popupBox =document.querySelector("#popupBox");
 const popupInfo =document.querySelector("#popupBox div");
 const closeButton =document.querySelector("#closeButton");
 
 
-//Creates a card for each movie  
+//Creates a card for each recipe  
 allRecipes.forEach(recipe => {
     //console.log(recipe);
     const recipeCard = document.createElement("section");
@@ -16,7 +16,7 @@ allRecipes.forEach(recipe => {
         <button> Link</button>
     `;
     recipeCard.querySelector("button").addEventListener("click", () => showStuff(recipe))
-    showMovies.appendChild(recipeCard);
+    showRecipes.appendChild(recipeCard);
 });
 
 //shows info for each card/dialog once more info is clicked and has a close button
