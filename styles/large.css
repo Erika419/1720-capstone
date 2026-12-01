@@ -1,25 +1,43 @@
-@media only screen and (min-width:65rem){
+@media only screen and (min-width: 40rem) {
 
-    body{
-        display: grid;
-        grid-template-columns: 200px auto;
+    header, main, nav, footer{
+        max-width:1200px;
+        margin: 0 auto;
     }
 
+    header{
+    grid-template-columns: 24px auto 44px;
+    }
+
+       /**Navigation Stuff tag**/
+
     nav{
-        grid-row: 1/span 2;
+        display: block;
+        background-color: rgb(119, 197, 223);
     }
 
     nav ul{
-        position: fixed;
-        flex-direction: column;
-        height:100vh;
-        width: 200px;
-        justify-content: center;
+        display: flex;
+        margin: 10px;
+        background-color: rgb(119, 197, 223);
     }
 
-        /**cards tag**/
-    .cards{
-        display:grid;
-        grid-template-columns: 1fr 1fr 1fr;
+    nav li a.active {
+    background-color: var(--color-mygrey-40);
     }
+
+    nav a{
+        border-left: solid 1px rgba(245, 242, 242, 0.2);
+        padding: .4rem 20px;
+        background-color: rgb(119, 197, 223);
+    }
+
+    nav a:hover{
+    background-color: rgb(180, 58, 180);
+    }
+
+    nav li:last-child a{
+        border-right: solid 1px rgba(245, 242, 242, 0.2);
+    }
+
 }

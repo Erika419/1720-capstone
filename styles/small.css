@@ -1,35 +1,20 @@
 /**Cholor Scheme**/
 :root{
-/*Add Transparent Colors*/
---color-trans10: rgba(255, 255, 255, 0.1);
---color-trans20: rgba(255, 255, 255, 0.2);
---color-trans30: rgba(255, 255, 255, 0.3);
---color-trans40: rgba(255, 255, 255, 0.4);
---color-trans50: rgba(255, 255, 255, 0.5);
---color-trans60: rgba(255, 255, 255, 0.6);
---color-trans70: rgba(255, 255, 255, 0.7);
---color-trans80: rgba(255, 255, 255, 0.8);
---color-trans90: rgba(255, 255, 255, 0.9);
-/*Add a selection of Colors*/
---color1: #590000;
---color2: #595900;
---color3: #005900;
---color4: #005959;
---color5: #000059;
---color6: #590059;
---color7: #592f00;
-/*Add a grey scale Colors*/
---color-mygrey-05: lab(98% 0 0);
---color-mygrey-10: lab(97% 0 0);
---color-mygrey-20: lab(91% 0 0);
---color-mygrey-30: lab(85% 0 0);
---color-mygrey-40: lab(66% 0 0);
---color-mygrey-50: lab(48% 0 0);
---color-mygrey-60: lab(34% 0 0);
---color-mygrey-70: lab(27% 0 0);
---color-mygrey-80: lab(15% 0 0);
---color-mygrey-90: lab(8% 0 0);
---color-mygrey-95: lab(3% 0 0);
+    --color-primary: #cc33aa;
+    --color-secondary: #5577aa;
+    /**series of gray**/
+    --color-mygrey-05:lab(98% 0 0);
+    --color-mygrey-10:lab(97% 0 0);
+    --color-mygrey-20:lab(91% 0 0);
+    --color-mygrey-30:lab(85% 0 0);
+    --color-mygrey-40:lab(66% 0 0);
+    --color-mygrey-50:lab(48% 0 0);
+    --color-mygrey-60:lab(34% 0 0);
+    --color-mygrey-70:lab(27% 0 0);
+    --color-mygrey-80:lab(15% 0 0);
+    --color-mygrey-90:lab(8% 0 0);
+    --color-mygrey-95:lab(3% 0 0);
+
 }
 
 /**Border-Box**/
@@ -39,19 +24,32 @@
 }
 
 /**body tag**/
-
-body {
-    font-family: "Playwrite AU SA Guides", cursive;
-    color: black;
-    background: no-repeat;
-    margin: 0;
-    padding: 0;
-    background-size: cover;
-    min-height: 100vh;
-    background-position: center;
-    transition: background-image 0.5s ease;
+body{
+  font-family: "Redaction 35", serif;
+  color: black;
+  background-color: var(--color-mygrey-90);
 }
 
+/**header tag**/
+header{
+    padding: 10px;
+    border-bottom: solid 1px #ddd;
+    display: grid;
+    align-items: center;
+    column-gap: 8px;
+    grid-template-columns: 24px 1fr auto;
+}
+
+header img{
+    display: block;
+    width: 100%;
+    height: auto;
+    padding-bottom: 5px;
+}
+
+header span{
+    color: var(--color-secondary);
+}
 
 /**navigation tag**/
 nav{ 
@@ -90,6 +88,7 @@ nav.show{
 nav li a.active {
     background-color: var(--color-mygrey-40);
 }
+
 
 /**Hamburger Stuff tag**/
 .hamburger{
