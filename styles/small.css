@@ -149,7 +149,13 @@ nav li a.active {
     }
 
     #popupBox{
+        display:flex;
+        flex-direction: column;
         background-color: var(--color-mygrey-20);
+    }
+
+    .recipeLink{
+        padding:10px;
     }
 
 /**social media tag**/
