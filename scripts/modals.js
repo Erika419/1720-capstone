@@ -32,8 +32,10 @@ function showStuff(r){
     popupInfo.innerHTML = `
     <h2>${r.title}</h2>
     <img src="${r.images}" alt="${r.title}">
-    <p><span> Ingredients: </span> ${r.ingredients.join("\n")}</p>
-    <p><span> Directions: </span> ${r.directions.join("\n")}</p>`
+    <ul><span> Ingredients: </span>
+    <li>${r.ingredients.join("\n")}</li></ul>
+    <p><span>Directions:</span></p>
+    <ul>${r.directions.map(d => `<li>${d}</li>`).join("")}</ul>`
 
     popupBox.showModal();
 }
