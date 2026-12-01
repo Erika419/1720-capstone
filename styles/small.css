@@ -148,13 +148,13 @@ nav li a.active {
     padding: 30px;
     }
 
-    #popupBox{
+    #popupInfo{
         display:flex;
         flex-direction: column;
         background-color: var(--color-mygrey-20);
     }
 
-    .recipeLink{
+    #showStuff{
         padding:10px;
     }
 
