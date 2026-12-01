@@ -161,6 +161,7 @@ nav li a.active {
         justify-content: center;
         align-items: center;
         padding: 10px;
+        background-color: red;
     };
 
 /**social media tag**/
