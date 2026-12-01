@@ -10,12 +10,12 @@ const closeButton =document.querySelector("#closeButton");
  // Creates a card for each recipe
 allRecipes.forEach(recipe => {
 
-    const recipeCard = document.createElement("section");
-
     if (recipe.title === "Honey Salmon") {
-            
+        
+        const recipeCard = document.createElement("section");
+
         recipeCard.innerHTML = `
-            <h3>"AAA" + ${recipe.title}</h3>
+            <h3>"bbb" + ${recipe.title}</h3>
             <a href="#" class="recipeLink">View ${recipe.title}</a>
         `;
 
