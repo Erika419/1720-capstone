@@ -12,7 +12,7 @@ allRecipes.forEach(recipe => {
 
     const recipeCard = document.createElement("section");
 
-    if (recipe.title === "View Honey Salmon") {
+    if (recipe.title === "Honey Salmon") {
             
         recipeCard.innerHTML = `
             <h3>${recipe.title}</h3>
