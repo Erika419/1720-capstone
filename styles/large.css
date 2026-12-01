@@ -9,6 +9,10 @@
     grid-template-columns: 24px auto 44px;
     }
 
+    .hamburger {
+        display: none;
+    }
+
        /**Navigation Stuff tag**/
 
     nav{
