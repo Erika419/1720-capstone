@@ -2,7 +2,7 @@ import { allRecipes } from "../data/recipes.mjs";
 
 const showRecipes = document.querySelector("#showRecipes");
 const popupBox =document.querySelector("#popupBox");
-const popupInfo =document.querySelector("#popupBox div");
+const popupInfo = document.querySelector("#popupInfo");
 const closeButton =document.querySelector("#closeButton");
 
 
@@ -12,7 +12,7 @@ allRecipes.forEach(recipe => {
     const recipeCard = document.createElement("section");
     recipeCard.innerHTML =`
         <h2>${recipe.title}</h2>
-        <img src="images/${recipe.images}" alt="${recipe.title}" width="200" height="300">
+        <img src="${recipe.images}" alt="${recipe.title}" width="200" height="300">
         <button> Link</button>
     `;
     recipeCard.querySelector("button").addEventListener("click", () => showStuff(recipe))
