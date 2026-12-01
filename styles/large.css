@@ -1,0 +1,25 @@
+@media only screen and (min-width:65rem){
+
+    body{
+        display: grid;
+        grid-template-columns: 200px auto;
+    }
+
+    nav{
+        grid-row: 1/span 2;
+    }
+
+    nav ul{
+        position: fixed;
+        flex-direction: column;
+        height:100vh;
+        width: 200px;
+        justify-content: center;
+    }
+
+        /**cards tag**/
+    .cards{
+        display:grid;
+        grid-template-columns: 1fr 1fr 1fr;
+    }
+}

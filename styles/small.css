@@ -1,0 +1,383 @@
+/**Cholor Scheme**/
+:root{
+/*Add Transparent Colors*/
+--color-trans10: rgba(255, 255, 255, 0.1);
+--color-trans20: rgba(255, 255, 255, 0.2);
+--color-trans30: rgba(255, 255, 255, 0.3);
+--color-trans40: rgba(255, 255, 255, 0.4);
+--color-trans50: rgba(255, 255, 255, 0.5);
+--color-trans60: rgba(255, 255, 255, 0.6);
+--color-trans70: rgba(255, 255, 255, 0.7);
+--color-trans80: rgba(255, 255, 255, 0.8);
+--color-trans90: rgba(255, 255, 255, 0.9);
+/*Add a selection of Colors*/
+--color1: #590000;
+--color2: #595900;
+--color3: #005900;
+--color4: #005959;
+--color5: #000059;
+--color6: #590059;
+--color7: #592f00;
+/*Add a grey scale Colors*/
+--color-mygrey-05: lab(98% 0 0);
+--color-mygrey-10: lab(97% 0 0);
+--color-mygrey-20: lab(91% 0 0);
+--color-mygrey-30: lab(85% 0 0);
+--color-mygrey-40: lab(66% 0 0);
+--color-mygrey-50: lab(48% 0 0);
+--color-mygrey-60: lab(34% 0 0);
+--color-mygrey-70: lab(27% 0 0);
+--color-mygrey-80: lab(15% 0 0);
+--color-mygrey-90: lab(8% 0 0);
+--color-mygrey-95: lab(3% 0 0);
+}
+
+/**Border-Box**/
+*{
+    box-sizing: border-box;
+    scroll-behavior: smooth;
+}
+
+/**body tag**/
+
+body {
+    font-family: "Quicksand", sans-serif;
+    color: black;
+    background: no-repeat;
+    margin: 0;
+    padding: 0;
+    background-size: cover;
+    min-height: 100vh;
+    background-position: center;
+    transition: background-image 0.5s ease;
+}
+
+
+/**navigation tag**/
+nav {
+    background-color: var(--color-mygrey-90);
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+    width: 100%;
+}
+
+nav img{
+    height: 25px;
+    width: auto;
+}
+
+nav ul{
+    display: flex;
+    margin: 0;
+    padding: 0;
+    list-style-type: none;
+    background-color: rgb(119, 197, 223);
+}
+
+nav li{
+    width: 100%;
+}
+
+nav span{
+    display: none;
+}
+
+nav a{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 0.8rem;
+    font-weight: 400;
+    border-left: solid 1px rgba(245, 242, 242, 0.2);
+    text-decoration: none;
+    padding: 0.85rem 10px;
+    background-color: rgb(119, 197, 223);
+}
+
+nav a:hover{
+    background-color: var(--color-trans20);
+}
+
+nav li:last-child a{
+    border-right: solid 1px rgba(245, 242, 242, 0.2);
+}
+
+nav.show{
+    display: block;
+}
+
+nav li.active a{
+    background-color: var(--color-trans10);
+}
+
+/**main stuff tag**/
+
+    main {
+    overflow: visible;
+    }
+
+    #home{
+        background-color: var(--color1);
+    }
+
+    #aboutMe{
+        background-color: var(--color2);
+    }
+
+    #education{
+        background-color: var(--color3);
+    }
+
+    #careerGoals{
+        background-color: var(--color4);
+    }
+
+    #technologySkills{
+        background-color: var(--color5);
+    }
+
+    #jobs{
+        background-color: var(--color6);
+    }
+
+    #contact{
+        background-color: var(--color7);
+    }
+
+    article{
+        min-height: 100vh;
+        padding-top: 50px;
+    }
+
+    article h1, article h2{
+        color: var(--color-trans80);
+        margin: 0;
+        padding: 1rem 10px;
+        font-size: 2rem;
+        font-weight: 600;
+    }
+
+    /**cards tag**/
+    .cards{
+        display:grid;
+        grid-template-columns: 1fr;
+    }
+
+    .cards section{
+        background-color: var(--color-trans10);
+        border: 1px solid var(--color-trans20);
+        border-radius: 10px;
+        overflow: hidden;
+        margin: 1rem 10px;
+    }
+
+    .cards h3{
+        background-color: var(--color-trans30);
+        margin:0;
+        padding: 1rem 0;
+        text-align: center;
+        color: var(--color-mygrey-05);
+    }
+
+    .cards img{
+        display: block;
+        width: 100%;
+        height: 10rem;
+    }
+
+    .cards p{
+        font-weight: 300;
+        color:white;
+        padding: 8px;
+    }
+
+    h1, h2, h3, p{ 
+        margin: 0;
+    }
+
+    h2{
+    color: #5577aa;
+    }
+
+    p{
+        color: var(--color-mygrey-60);
+        }
+
+    /**Form**/
+        /* Style inputs with type="text", select elements and textareas */
+        input[type=text], select, textarea {
+        width: 100%; /* Full width */
+        padding: 12px; /* Some padding */ 
+        border: 1px solid #ccc; /* Gray border */
+        border-radius: 4px; /* Rounded borders */
+        box-sizing: border-box; /* Make sure that padding and width stays in place */
+        margin-top: 6px; /* Add a top margin */
+        margin-bottom: 16px; /* Bottom margin */
+        resize: vertical /* Allow the user to vertically resize the textarea (not horizontally) */
+        }
+
+        /* Style the submit button with a specific background color etc */
+            input[type=submit] {
+            background-color: #04AA6D;
+            color: white;
+             padding: 12px 20px;
+             border: none;
+             border-radius: 4px;
+             cursor: pointer;
+            }
+
+        /* When moving the mouse over the submit button, add a darker green color */
+            input[type=submit]:hover {
+            background-color: #45a049;
+        }
+
+        /* Add a background color and some padding around the form */
+            .container {
+            border-radius: 5px;
+            background-color: #f2f2f2;
+            padding: 20px;
+        }
+
+
+    
+
+/**social media tag**/
+    .social{
+        display:flex;
+        justify-content:center;
+        column-gap: 8px;
+    }
+
+    .social img{
+        display: block;
+        width: 22px;
+        height: 22px;
+    }
+
+    .social a{
+        border: solid 1px rgb(0,0,0,0.2);
+        border-radius: 4px;
+        width: 22px;
+        height: 22px;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        background-color: rgb(255.255.255, 0.3);
+    }
+
+    .social a:hover{
+        background-color: rgb(255.255.255, 0.8);
+    }
+
+
+    /**Form Layout tag**/
+    form{
+    margin: 1rem 10px;
+
+    label{
+        display: block;
+        font-size: 0.7rem;
+        font-weight: 600;
+        padding-top:0.2rem;
+        color: var(--color-mygrey-40);
+        text-transform: uppercase;
+    }
+
+    input[type="number"]{
+        display:block;
+        margin: 0.1rem 0 1rem 0;
+        padding: 0.6rem 10px;
+        border: 1px solid var(--color-mygrey-10);
+        border-radius: 4px;
+        border-left-width: 5px;
+        border-left-color: var(--color-mygrey-10);
+        font-size: 0.8rem;
+        background-color: var(--color-mygrey-05);
+        width: 90%;
+        &::placeholder{
+            color: var(--color-mygrey-30);
+        }
+    }
+
+    input:required{
+        border-left-color: var(--color-primary);
+    }
+
+    input:focus{
+        outline: none;
+        border-left-color: var(--color-secondary);
+    }
+
+    input:required:valid{
+        border-left-color: var(--color-secondary);
+    }
+
+    #button{
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        text-align: center;
+        background-color: var(--color-secondary);
+        color: var(--color-mygrey-0);
+        font-size: 1rem;
+        border:none;
+        border-radius: 1rem;
+        padding: 0.75rem 1.5rem;
+        margin: 2rem 0;
+        -webkit-appearance: none;
+        appearance:none;
+        &:hover{
+            box-shadow: 0 0 10px var(--color-mygrey-30);
+        }
+    }
+}
+
+/**1720-Weather styling**/
+#info{
+    background-color: rgba(208, 208, 208, 0.542);
+    display:flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    height: auto;
+    margin: 0 auto;  
+}
+
+#button-container{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 10px;
+    flex-wrap: wrap;
+}
+
+button{
+    padding:10px;
+    background-color: var(--color-primary);
+    color:white;
+     &:hover{
+        box-shadow: 0 0 10px rgba(0,0,0,0.3);
+}
+}
+
+h2{
+    color:black;
+    background-color: rgba(208, 208, 208, 0.542);
+    width:auto;
+
+        display: flex;
+    justify-content: center;
+    align-items: center;
+        flex-wrap: wrap;
+}
+
+/**footer tag**/
+    footer{
+        background-color: #ddd;
+        padding: 1rem 0;
+        text-align: center;
+        font-weight: 200;
+        font-size: 0.75rem;
+}
