@@ -191,7 +191,7 @@ nav li a.active {
             width:44px;
             border-radius: 10%;
             color:white;
-            font-size: 0.5rem;
+            font-size: 0.75rem;
         }
 
     /*formats images to be responsive*/
@@ -208,7 +208,7 @@ nav li a.active {
         justify-content: center;
         align-items: center;
         gap: 10px;
-        
+        background-color: red;
     }
 
 
