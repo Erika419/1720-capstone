@@ -113,6 +113,11 @@ nav li a.active {
 
 }
 
+#site-logo{
+    display: none;
+    margin: 0 auto;
+}
+
 /**main stuff tag**/
 
     main {
