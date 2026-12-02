@@ -113,11 +113,16 @@ nav li a.active {
 
 }
 
-#site-logo{
-    display: flex;
-    flex-direction: row;
+#titleImage{
     height: 44px;
     width: 44px;
+}
+
+#headLogo{
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    gap: 10px;
 }
 
 /**main stuff tag**/
