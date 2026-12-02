@@ -34,7 +34,7 @@
         border-left: solid 1px rgba(245, 242, 242, 0.2);
         padding: .4rem 20px;
         background-color: rgb(119, 197, 223);
-        height: 22px;
+        height: 44px;
     }
 
     nav a:hover{
@@ -64,4 +64,7 @@
         top: 1rem;
     }
 
+    button{
+        height: 44px;
+    }
 }

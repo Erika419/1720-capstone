@@ -116,5 +116,88 @@
       "Bake for 18–22 minutes, or until a toothpick inserted in the center comes out clean or with a few moist crumbs.",
       "Cool the muffins in the pan for 5 minutes, then transfer to a rack."
     ]
+  },
+  {
+    "category": "Main Course",
+    "title": "Creamy Garlic Parmesan Chicken",
+    "images": "images/garlic-parmesan-chicken.jpg",
+    "ingredients": [
+      "2 boneless, skinless chicken breasts",
+      "1 tablespoon olive oil",
+      "3 cloves garlic, minced",
+      "1 cup heavy cream",
+      "1/2 cup grated Parmesan cheese",
+      "1 teaspoon Italian seasoning",
+      "1/2 teaspoon salt",
+      "1/4 teaspoon black pepper",
+      "2 tablespoons fresh parsley"
+    ],
+    "directions": [
+      "Season the chicken breasts with salt and black pepper.",
+      "Heat olive oil in a skillet over medium heat.",
+      "Cook the chicken for 5–7 minutes per side until fully cooked.",
+      "Remove the chicken and add minced garlic to the skillet.",
+      "Stir in heavy cream, Parmesan cheese, and Italian seasoning.",
+      "Simmer until the sauce thickens.",
+      "Return the chicken to the skillet and coat with sauce.",
+      "Garnish with fresh parsley and serve."
+    ]
+  },
+  {
+    "category": "Breakfast",
+    "title": "Strawberry French Toast",
+    "images": "images/strawberry-french-toast.jpg",
+    "ingredients": [
+      "4 slices thick-cut bread",
+      "2 large eggs",
+      "1/2 cup milk",
+      "1 teaspoon vanilla extract",
+      "1/2 teaspoon ground cinnamon",
+      "1 tablespoon butter",
+      "1 cup fresh strawberries, sliced",
+      "2 tablespoons maple syrup",
+      "Powdered sugar for serving"
+    ],
+    "directions": [
+      "Whisk together eggs, milk, vanilla extract, and cinnamon in a shallow bowl.",
+      "Dip each bread slice into the egg mixture, coating both sides.",
+      "Melt butter in a skillet over medium heat.",
+      "Cook each bread slice for 2–3 minutes per side until golden brown.",
+      "Transfer the French toast to a serving plate.",
+      "Top with sliced strawberries and maple syrup.",
+      "Sprinkle with powdered sugar and serve warm."
+    ]
+  },
+  {
+    "category": "Side Dish",
+    "title": "Loaded Baked Potato Soup",
+    "images": "images/loaded-baked-potato-soup.jpg",
+    "ingredients": [
+      "4 large russet potatoes, peeled and diced",
+      "4 slices bacon, chopped",
+      "1 small yellow onion, diced",
+      "3 cloves garlic, minced",
+      "3 tablespoons butter",
+      "3 tablespoons all-purpose flour",
+      "4 cups chicken broth",
+      "1 cup milk",
+      "1/2 cup sour cream",
+      "1 cup shredded cheddar cheese",
+      "1/2 teaspoon salt",
+      "1/4 teaspoon black pepper",
+      "2 tablespoons chopped green onions"
+    ],
+    "directions": [
+      "Cook the chopped bacon in a large pot until crispy. Remove and set aside.",
+      "Add the diced onion to the pot and cook until softened.",
+      "Stir in the garlic and butter.",
+      "Add the flour and stir for about one minute.",
+      "Gradually whisk in the chicken broth and milk.",
+      "Add the diced potatoes and bring the soup to a simmer.",
+      "Cook for 15–20 minutes until the potatoes are tender.",
+      "Stir in the sour cream and shredded cheddar cheese.",
+      "Season with salt and black pepper.",
+      "Serve topped with crispy bacon and green onions."
+    ]
   }
 ]
