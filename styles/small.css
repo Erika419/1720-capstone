@@ -211,7 +211,6 @@ nav li a.active {
     max-width: 100%;   /* Never exceed container width */
     height: auto;      /* Keep aspect ratio */
     display: block;
-    padding: 30px;
     }
 
     #popupInfo{
