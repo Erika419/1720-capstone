@@ -53,4 +53,14 @@
         
     }
 
+    .recipe-layout {
+        grid-template-columns: 220px 1fr;
+        align-items: start;
+    }
+
+    .recipe-sidebar {
+        position: sticky;
+        top: 1rem;
+    }
+
 }

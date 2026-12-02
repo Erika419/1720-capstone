@@ -23,19 +23,18 @@
 <meta property="og:type" content="website" />
 
 <!-- Favicon -->
-<link rel="icon" type="image/png" href="/1720-capstone/images/favicon-96x96.png" sizes="96x96" />
-<link rel="icon" type="image/svg+xml" href="/1720-capstone/images/favicon.svg" />
-<link rel="shortcut icon" href="/1720-capstone/images/favicon.ico" />
-<link rel="apple-touch-icon" sizes="180x180" href="/1720-capstone/images/apple-touch-icon.png" />
+<link rel="icon" type="image/png" href="images/favicon-96x96.png" sizes="96x96" />
+<link rel="icon" type="image/svg+xml" href="images/favicon.svg" />
+<link rel="shortcut icon" href="images/favicon.ico" />
+<link rel="apple-touch-icon" sizes="180x180" href="images/apple-touch-icon.png" />
 <meta name="apple-mobile-web-app-title" content="capstone" />
-<link rel="manifest" href="/1720-capstone/images/site.webmanifest" />
+<link rel="manifest" href="images/site.webmanifest" />
 
     <!--SCRIPTS--->
     
     <script src="scripts/year.js" defer> </script>
     <script src="scripts/navigation.js" defer> </script>
-     <script src="scripts/background.js" type="module"> </script>
-     <script src="scripts/modals.js" type="module"> </script>
+    <script src="scripts/modals.js" defer> </script>
 </head>
 
 
@@ -86,7 +85,13 @@
         <main>
 
             <h1>Recipes</h1>
-            <div id="showRecipes"></div>
+            <div class="recipe-layout">
+                <div class="recipe-sidebar">
+                    <h2>Recipe types</h2>
+                    <ul id="recipeCategories"></ul>
+                </div>
+                <div id="showRecipes"></div>
+            </div>
             <dialog id="popupBox" class="show-stuff">
                 <div id="popupInfo"></div>
                 <button id="closeButton">Close</button>
