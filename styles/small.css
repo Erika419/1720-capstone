@@ -71,6 +71,7 @@ nav a{
     text-decoration: none;
     padding: 0.85rem 10px;
     background-color: rgb(119, 197, 223);
+    height: 44px;
 }
 
 nav a:hover{
@@ -146,6 +147,7 @@ nav li a.active {
         padding: 0.6rem;
         text-align: left;
         font: inherit;
+        height: 44px;
     }
 
     .recipe-sidebar button:hover,
