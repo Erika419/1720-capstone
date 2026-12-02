@@ -192,6 +192,7 @@ nav li a.active {
             border-radius: 10%;
             color:white;
             font-size: 0.75rem;
+            justify-content: center;
         }
 
     /*formats images to be responsive*/
@@ -204,11 +205,10 @@ nav li a.active {
 
     #popupInfo{
         display:flex;
-        flex-direction: row; 
+        flex-direction: column; 
         justify-content: center;
         align-items: center;
         gap: 10px;
-        background-color: red;
     }
 
 
