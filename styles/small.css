@@ -114,8 +114,10 @@ nav li a.active {
 }
 
 #site-logo{
-    display: none;
-    margin: 0 auto;
+    display: flex;
+    flex-direction: row;
+    height: 44px;
+    width: 44px;
 }
 
 /**main stuff tag**/
