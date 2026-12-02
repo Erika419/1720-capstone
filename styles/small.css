@@ -72,6 +72,8 @@ nav a{
     padding: 0.85rem 10px;
     background-color: rgb(119, 197, 223);
     height: 44px;
+    justify-content: center;
+    align-items: center;
 }
 
 nav a:hover{

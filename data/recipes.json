@@ -120,7 +120,7 @@
   {
     "category": "Main Course",
     "title": "Creamy Garlic Parmesan Chicken",
-    "images": "images/garlic-parmesan-chicken.jpg",
+    "images": "images/garlic-parmesan-chicken.webp",
     "ingredients": [
       "2 boneless, skinless chicken breasts",
       "1 tablespoon olive oil",
@@ -146,7 +146,7 @@
   {
     "category": "Breakfast",
     "title": "Strawberry French Toast",
-    "images": "images/strawberry-french-toast.jpg",
+    "images": "images/strawberry-french-toast.webp",
     "ingredients": [
       "4 slices thick-cut bread",
       "2 large eggs",
@@ -171,7 +171,7 @@
   {
     "category": "Side Dish",
     "title": "Loaded Baked Potato Soup",
-    "images": "images/loaded-baked-potato-soup.jpg",
+    "images": "images/loaded-baked-potato-soup.webp",
     "ingredients": [
       "4 large russet potatoes, peeled and diced",
       "4 slices bacon, chopped",
